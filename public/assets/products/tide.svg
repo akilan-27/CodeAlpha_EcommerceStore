@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+<defs><linearGradient id="fold"><stop stop-color="#111" stop-opacity=".35"/><stop offset=".065" stop-color="white" stop-opacity=".16"/><stop offset=".11" stop-color="#111" stop-opacity=".13"/><stop offset=".2" stop-color="white" stop-opacity=".08"/><stop offset="1" stop-color="#111" stop-opacity=".11"/></linearGradient></defs>
+<g transform="rotate(9 200 160)"><rect x="121" y="43" width="159" height="247" rx="10" fill="#744f35" /><rect x="120" y="40" width="159" height="246" rx="10" fill="#f2e4bf" /><rect x="116" y="32" width="168" height="247" rx="10" fill="#263c73" /><rect x="116" y="32" width="168" height="247" rx="10" fill="url(#fold)" /><path d="M133 32v247" stroke="#142126" opacity=".25" stroke-width="2"/><path d="M254 278v23l-6-5-6 5v-23" fill="#b5804c"/><path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(0 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(18 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(36 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(54 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(72 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(90 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(108 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(126 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(144 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(162 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(180 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(198 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(216 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(234 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(252 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(270 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(288 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(306 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(324 205 180)"/>
+<path d="M205 145v24" stroke="#efc77f" stroke-width="2" transform="rotate(342 205 180)"/><text x="206" y="110" text-anchor="middle" fill="#ffdfa4" font-family="Georgia,serif" font-size="35">Tide</text><path d="M186 240h38" stroke="#ffdfa4"/></g>
+</svg>

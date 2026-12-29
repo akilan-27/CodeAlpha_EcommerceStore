@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+<defs><linearGradient id="fold"><stop stop-color="#111" stop-opacity=".35"/><stop offset=".065" stop-color="white" stop-opacity=".16"/><stop offset=".11" stop-color="#111" stop-opacity=".13"/><stop offset=".2" stop-color="white" stop-opacity=".08"/><stop offset="1" stop-color="#111" stop-opacity=".11"/></linearGradient></defs>
+<g transform="rotate(24 200 160)"><g transform="translate(166 22)"><rect x="0" y="0" width="28" height="239" rx="8" fill="#273034" /><rect x="0" y="84" width="28" height="6" rx="0" fill="#d3b87f" /><rect x="8" y="18" width="5" height="57" rx="2" fill="#d3b87f" /><rect x="21" y="6" width="3" height="221" rx="2" fill="#fff" opacity=".18"/><path fill="#bb9557" d="M5 238h18l-9 22z"/></g>
+<g transform="translate(208 42)"><rect x="0" y="0" width="28" height="239" rx="8" fill="#273034" /><rect x="0" y="84" width="28" height="6" rx="0" fill="#d3b87f" /><rect x="8" y="18" width="5" height="57" rx="2" fill="#d3b87f" /><rect x="21" y="6" width="3" height="221" rx="2" fill="#fff" opacity=".18"/><path fill="#bb9557" d="M5 238h18l-9 22z"/></g></g>
+</svg>

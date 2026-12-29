@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+<defs><linearGradient id="fold"><stop stop-color="#111" stop-opacity=".35"/><stop offset=".065" stop-color="white" stop-opacity=".16"/><stop offset=".11" stop-color="#111" stop-opacity=".13"/><stop offset=".2" stop-color="white" stop-opacity=".08"/><stop offset="1" stop-color="#111" stop-opacity=".11"/></linearGradient></defs>
+<g transform="rotate(-10 200 160)"><rect x="109" y="54" width="182" height="243" rx="7" fill="#b7acda" /><rect x="109" y="44" width="182" height="241" rx="7" fill="#fffdfb" /><path stroke="#d4cfea" d="M115 77h170"/>
+<path stroke="#d4cfea" d="M115 89h170"/>
+<path stroke="#d4cfea" d="M115 101h170"/>
+<path stroke="#d4cfea" d="M115 113h170"/>
+<path stroke="#d4cfea" d="M115 125h170"/>
+<path stroke="#d4cfea" d="M115 137h170"/>
+<path stroke="#d4cfea" d="M115 149h170"/>
+<path stroke="#d4cfea" d="M115 161h170"/>
+<path stroke="#d4cfea" d="M115 173h170"/>
+<path stroke="#d4cfea" d="M115 185h170"/>
+<path stroke="#d4cfea" d="M115 197h170"/>
+<path stroke="#d4cfea" d="M115 209h170"/>
+<path stroke="#d4cfea" d="M115 221h170"/>
+<path stroke="#d4cfea" d="M115 233h170"/>
+<path stroke="#d4cfea" d="M115 245h170"/>
+<path stroke="#d4cfea" d="M115 257h170"/>
+<path stroke="#d4cfea" d="M115 269h170"/><path stroke="#d4cfea" d="M122 62v214" transform="translate(0 0)"/>
+<path stroke="#d4cfea" d="M122 62v214" transform="translate(12 0)"/>
+<path stroke="#d4cfea" d="M122 62v214" transform="translate(24 0)"/>
+<path stroke="#d4cfea" d="M122 62v214" transform="translate(36 0)"/>
+<path stroke="#d4cfea" d="M122 62v214" transform="translate(48 0)"/>
+<path stroke="#d4cfea" d="M122 62v214" transform="translate(60 0)"/>
+<path stroke="#d4cfea" d="M122 62v214" transform="translate(72 0)"/>
+<path stroke="#d4cfea" d="M122 62v214" transform="translate(84 0)"/>
+<path stroke="#d4cfea" d="M122 62v214" transform="translate(96 0)"/>
+<path stroke="#d4cfea" d="M122 62v214" transform="translate(108 0)"/>
+<path stroke="#d4cfea" d="M122 62v214" transform="translate(120 0)"/>
+<path stroke="#d4cfea" d="M122 62v214" transform="translate(132 0)"/>
+<path stroke="#d4cfea" d="M122 62v214" transform="translate(144 0)"/>
+<path stroke="#d4cfea" d="M122 62v214" transform="translate(156 0)"/><rect x="109" y="36" width="182" height="31" rx="5" fill="#a18ac7" /></g>
+</svg>
