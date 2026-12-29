@@ -129,15 +129,4 @@ Product sorting accepts `featured`, `newest`, `price_asc` and `price_desc`. The 
 
 Run `npm test` to start a temporary HTTP server. The suite covers all 13 API operations, seven HTML pages, local assets, repeatable seeding, password hashing, cookie revocation, input validation and order ownership. It also tests a stock conflict in which another shopper buys the last units after an item is added to a cart.
 
-## Two-minute LinkedIn video walkthrough script
-
-| Time | Show | Suggested narration |
-| --- | --- | --- |
-| 0:00–0:15 | Storefront and catalogue | “This is Paper Trail, my e-commerce project for the CodeAlpha full-stack internship. It takes a customer from browsing stationery through to a saved order receipt.” |
-| 0:15–0:35 | Filter Notebooks, open Field Notes | “The store has twelve illustrated products across four categories. I can filter by category, search by name and sort by price. Each product page shows the rating, description and remaining stock.” |
-| 0:35–0:55 | Sign in, add a notebook and increase quantity | “After signing in I can add a notebook to my cart. The cart is saved in SQLite. Watch the delivery charge change when I increase the quantity to two and cross the free-delivery threshold.” |
-| 0:55–1:15 | Enter fictional details and place the order | “This checkout simulates cash on delivery. Express recalculates the total, checks inventory, saves the order and clears the cart in one transaction. If stock runs out, the customer keeps their cart.” |
-| 1:15–1:35 | Open the receipt and order history | “The receipt stores each product's original price. Orders belong to the signed-in customer. The server checks ownership each time someone opens a receipt, even if they already know its link.” |
-| 1:35–2:00 | Show the routes, passing tests and repository | “The frontend uses HTML, CSS and JavaScript. The backend uses Express, SQLite, bcrypt and signed session tokens. The automated tests check every route, including failed checkout and private receipts. You can find the source code and setup guide in my GitHub repository, CodeAlpha_EcommerceStore.” |
-
 Include the [GitHub repository link](https://github.com/akilan-27/CodeAlpha_EcommerceStore) in the LinkedIn post and tag **@CodeAlpha**. Use a demo account and avoid showing credentials or environment files on screen.
