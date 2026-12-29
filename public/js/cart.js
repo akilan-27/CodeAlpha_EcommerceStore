@@ -34,7 +34,8 @@ init(() => {
         cart = button.hasAttribute('data-remove')
           ? await api('cart/' + id, 'DELETE')
           : await api('cart/' + id, 'PATCH', {
-              quantity: item.quantity + Number(button.dataset.step),
+              // Stock may have fallen by several units since the item was added.
+              quantity: Math.min(item.stock, item.quantity + Number(button.dataset.step)),
             });
         draw();
         toast('Cart updated');

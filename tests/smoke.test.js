@@ -1,4 +1,5 @@
 import { test, before, after } from 'node:test';
+import { numberId, textField } from '../server/middleware/errorHandler.js';
 import assert from 'node:assert/strict';
 import { once } from 'node:events';
 import { mkdtempSync, rmSync, existsSync } from 'node:fs';
@@ -130,6 +131,8 @@ test('catalogue lookup, combined search, sorting and pagination', async () => {
   assert.deepEqual((await c('products/1')).product, list.products[0]);
   assert.equal((await c('products?search=nonexistent')).total, 0);
   await c('products?sort=bad', 'GET', undefined, 400);
+  await c('products/1e1', 'GET', undefined, 400);
+  await c('products?search=a&search=b', 'GET', undefined, 400);
   await c('products?limit=0', 'GET', undefined, 400);
   await c('products/999', 'GET', undefined, 404);
 });
@@ -221,4 +224,16 @@ test('failed checkout rolls back the first line after another buyer takes the la
   assert.equal((await a('cart')).itemCount, 2);
   assert.deepEqual((await a('orders')).orders, []);
   assert.deepEqual(db.pragma('foreign_key_check'), []);
+});
+
+test('reject ambiguous IDs and malformed optional text without losing omitted defaults', () => {
+  for (const value of ['1e1', '0x10', '1.0', [1], true, {}, 0, -1]) {
+    assert.throws(() => numberId(value), { status: 400 });
+  }
+  assert.equal(numberId('12'), 12);
+  assert.equal(textField(undefined, 'Note', 80, 0), '');
+  assert.equal(textField('  ok  ', 'Note', 80, 0), 'ok');
+  for (const value of [[], {}, false, 0, null]) {
+    assert.throws(() => textField(value, 'Note', 80, 0), { status: 400 });
+  }
 });
